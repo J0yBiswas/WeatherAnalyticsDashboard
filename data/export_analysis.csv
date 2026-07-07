@@ -1,0 +1,11 @@
+city,country,temperature,feels_like,humidity,wind_speed,pressure,weather_code
+London,United Kingdom,26.4,25.6,36,14.0,1018.5,0
+New York,United States,20.1,21.9,95,11.7,1017.3,3
+Tokyo,Japan,20.2,23.2,93,2.9,1014.0,53
+Sydney,Australia,14.0,11.6,78,16.7,1034.3,51
+Dubai,United Arab Emirates,40.9,39.8,21,27.7,997.8,0
+Paris,France,26.8,28.9,45,4.8,1021.8,1
+Mumbai,India,27.9,32.0,85,18.4,999.3,80
+Cape Town,South Africa,17.1,18.6,85,0.6,1022.6,0
+São Paulo,Brazil,12.4,12.1,97,5.6,1021.3,3
+Toronto,Canada,16.4,15.1,71,11.2,1017.4,1
